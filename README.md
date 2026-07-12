@@ -24,7 +24,7 @@ No installation required — runs directly in the browser!
 
 ## 📦 How to Run Locally
 
-Just open `hand_tracker.html` in Chrome — that's it!
+Just open `index.html` in Chrome — that's it!
 
 ```bash
 git clone https://github.com/im-alisher/neon-hand-tracker.git
