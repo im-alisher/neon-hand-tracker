@@ -13,7 +13,7 @@ No installation required — runs directly in the browser!
 
 ## 🚀 Live Demo
 
-👉 [neon-hand-tracker.vercel.app](https://neon-hand-tracker.vercel.app)
+👉 https://im-alisher.github.io/neon-hand-tracker/
 
 ## 🛠️ Tech Stack
 
